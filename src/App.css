@@ -1,0 +1,250 @@
+
+
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #103A34, #0A0A0A);
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow-y: hidden;
+overflow-x: hidden;
+}
+.main {
+background: linear-gradient(to bottom, #17403b, #0A0A0A);
+  
+
+  background-size: cover;
+  background-position: center;
+}
+
+
+.top {
+  background-color: rgb(228, 230, 236);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;       
+  height: 45px;       
+
+  line-height: 1;    
+}
+
+   
+.nav {
+    padding:  0 20px;
+  
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+   
+}
+.logo{
+   font-style: italic;
+font-weight: bold;
+  color: rgb(47, 178, 62);
+  display: flex;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+
+}
+.logo h2 {
+  margin: 0;      
+  line-height: 1;
+  font-size: large;
+}
+
+
+
+.links {
+    display: flex;
+    gap: 80px;
+    font-style: italic;
+font-weight: bold;
+}
+.user{
+  margin-right: 15px;
+}
+.user,.links a {
+  color: rgb(47, 178, 62);
+
+ font-size: large;
+   font-style: italic;
+font-weight: bold;
+  line-height: 1;
+}
+.user:hover,
+.logo:hover,.links a:hover {
+    background-color: #555;
+    color: white;
+}
+.section {
+  width: 100%;
+  height: calc(100vh - 60px);
+  margin-top: 0;            
+  display: flex;
+  gap: 10vw;                 
+  justify-content: space-between;
+  align-items: center;
+   padding-top: 2vh; 
+}
+.lisde {
+
+
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;   
+   margin-left: 100px;             }
+
+.title {
+  max-width: 500px;
+  text-align: left;
+  margin-left: 200px;
+
+  color: #dad6ec;
+  font-size: 4.2vh;        
+  line-height: 1.15;        
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+
+  text-shadow: 2px 2px 5px rgb(239, 12, 12);
+}
+
+.content {
+  width: 600px;
+  height: 380px;
+ margin-left: 100px; 
+  border-radius: 1px;
+  box-shadow: 4px 4px 8px rgba(0,0,0,0.3);
+  overflow-y: scroll;
+}
+
+.content p {
+  text-align: left;
+  color: #eec3ec;
+  font-size: 30px;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+
+
+.ani {
+  width: 600px;
+  height: 380px;
+
+  overflow: hidden;
+
+  margin-left: auto;    
+  margin-right: 100px;   
+
+  border-radius: 15px;
+}
+
+
+.images {
+  display: flex;
+  animation: slide 5s linear infinite;
+}
+
+.images img {
+  width: 400px;
+  height: 400px;
+  
+}
+@keyframes slide {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-500px); }
+}
+.headings{
+   color: #dad6ec;
+    font-size: 70px;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: solid;
+    text-decoration: #5cbdb9;
+    margin-left: 100px;
+
+    text-shadow: 2px 2px 5px rgb(239, 12, 12);
+
+}
+
+.lists li{
+
+    color: #dad6ec;
+    font-size:25px;
+    font-weight: bold;
+    text-align:justify;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: solid;
+    text-decoration: #5cbdb9;
+
+    text-shadow: 2px 2px 5px rgb(239, 12, 12);
+
+}
+.price{
+
+  border:linear-gradient(to bottom, #0E211D, #0C0C0C);
+    font-size: 70px;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: solid;
+    text-decoration: #5cbdb9;
+
+    text-shadow: 2px 2px 5px rgb(239, 12, 12);
+}
+.tables {
+    margin: auto;
+    width: 600px;
+    border: 10px solid #5cbdb9;
+    border-radius: 25px;
+    padding: 10px;
+  
+    background: transparent;
+    border-collapse:collapse ;
+}
+
+/* Header styling */
+.tables .head th {
+    color:10px solid #5cbdb9;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    text-shadow: 2px 2px 5px rgb(239, 12, 12);
+
+    border: 5px solid #5cbdb9;  
+    padding: 10px 0;
+}
+.tables td,.tables tr:hover{
+  font-size: xx-large;
+}
+
+.tables tbody td {
+    color: #5cbdb9;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+
+    border: 5px solid #5cbdb9; 
+    padding: 10px 0;
+     text-shadow: 2px 2px 5px rgb(239, 12, 12);
+}
+.pricee {
+  font-size: 50px;
+  background-color: rgb(228, 230, 236);
+  font-weight: bold;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+
+  color: rgb(47, 178, 62);         
+  border-radius: 50px;
+
+  margin-left: 50px;}
+  
